@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Madhu | Web Developer Portfolio</title>
+
+    <meta name="description" content="Portfolio of Madhu, a web developer showcasing projects and technical skills.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="bar">
+
+        <a href="#top" class="brand">Madhu</a>
+
+        <nav>
+            <a href="#work">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main id="top">
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <h1>Hello, I'm Madhu. I build websites and web applications.</h1>
+
+            <p>
+                I am a passionate web developer interested in creating
+                user-friendly and responsive websites using HTML,
+                CSS, JavaScript and modern web technologies.
+            </p>
+
+            <a class="btn" href="#work">See My Projects</a>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section id="work">
+
+            <h2>My Projects</h2>
+
+            <div id="projects" class="grid">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+
+                    <h3>1. Student Management System</h3>
+
+                    <p>
+                        A web application designed to manage student
+                        information, including student names, roll
+                        numbers, courses and marks.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        HTML, CSS, JavaScript, Node.js, MongoDB
+                    </p>
+
+                </div>
+
+
+                <!-- Project 2 -->
+                <div class="project-card">
+
+                    <h3>2. Online Shopping Website</h3>
+
+                    <p>
+                        An online shopping website that allows users
+                        to browse products, view product details,
+                        add items to a shopping cart and place orders.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        HTML, CSS, JavaScript, React, Node.js
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills Section -->
+        <section id="skills">
+
+            <h2>My Skills</h2>
+
+            <ul class="chips">
+
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+                <li>Git</li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form id="contactForm" novalidate>
+
+                <label>
+                    Name
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                        maxlength="100">
+                </label>
+
+                <label>
+                    Email
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+                </label>
+
+                <label>
+                    Message
+                    <textarea
+                        name="body"
+                        rows="5"
+                        placeholder="Write your message"
+                        required
+                        maxlength="2000"></textarea>
+                </label>
+
+                <button class="btn" type="submit">
+                    Send Message
+                </button>
+
+                <p id="formMsg" role="status"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        © <span id="yr"></span> Madhu. All Rights Reserved.
+
+    </footer>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

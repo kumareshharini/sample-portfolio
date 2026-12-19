@@ -1,0 +1,42 @@
+{
+  "projects": [
+    {
+      "_id": "p1",
+      "title": "Student Management System",
+      "description": "A web application to manage student details, roll numbers, courses and marks.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Node.js",
+        "MongoDB"
+      ],
+      "liveUrl": "",
+      "repoUrl": "",
+      "createdAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "_id": "p2",
+      "title": "Online Shopping Website",
+      "description": "An online shopping website where users can browse products, view details and add items to their shopping cart.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js"
+      ],
+      "liveUrl": "",
+      "repoUrl": "",
+      "createdAt": "2026-12-19T11:00:00.000Z"
+    }
+  ],
+  "messages": [
+    {
+      "name": "harini",
+      "email": "yamunaharini193@gmail.com",
+      "body": "hello",
+      "createdAt": "2026-12-19T10:34:46.742Z"
+    }
+  ]
+}
